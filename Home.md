@@ -1,0 +1,1 @@
+Welcome to the DGiri-SEC-250-TechJournal wiki! This documents my notes from lecture videos, labs, online resources, and assignments. Copying from this page is highly discouraged due to the risk of plagiarism. However, you can use this as a resource to help you in completing your work.
