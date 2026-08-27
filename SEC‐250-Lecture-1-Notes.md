@@ -46,5 +46,3 @@ Internal Network: Network segmentation
 Host: Host-based firewalls, access controls, antivirus software
 Application: Input validation, authorization, authentication
 Data: Encryption, private keys, backups, access controls
-
-Tools, Standards, and Guidelines: 
