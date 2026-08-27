@@ -20,4 +20,31 @@ Risk: Possible futures are known and can be assigned scientific probabilities
 Uncertainty: Possible futures are known but can only be assigned subjective possibilities
 Ignorance: Possible futures are unknown or unimagined
 Things that are vulnerable:
-Emails, people, security cameras
+Emails, people, security cameras.
+
+Security in day-to-day life:
+Unlocking your phone using biometrics, logging into accounts using MFA, and using PINs for debit cards.
+
+What security could look like in 2035:
+Decreased use of passwords, increased use of AI in security systems, and quantum encryption.
+
+How Security is implemented: 
+Cybersecurity is implemented differently at every company and has no one solution.
+Depends on company budget
+Physical Security: Guards, locks, dogs, alarms, fences
+Assets that are being protected: 
+Stored data/data at rest: firewalls, antimalware, encryption, authentication, and patches
+Transient data/data in motion: firewalls, encryption, data loss prevention
+
+Two Major Approaches: Principle of least privilege, Data encryption
+
+Defense-In-Depth:
+Using multiple security measures and components on multiple layers. No layer is completely safe.
+Solution: Secure all layers and devices
+External Network: Firewalls, intrusion detection systems, and vpns
+Internal Network: Network segmentation
+Host: Host-based firewalls, access controls, antivirus software
+Application: Input validation, authorization, authentication
+Data: Encryption, private keys, backups, access controls
+
+Tools, Standards, and Guidelines: 
