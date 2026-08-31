@@ -1,0 +1,1 @@
+TechNova is using Apache web server version 2.4.49.
