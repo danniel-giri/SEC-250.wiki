@@ -14,3 +14,13 @@ port 8080: http
 
 Things that can be used: 
 SSH can be used to connect remotely to the server, FTP and samba can be exploited, and mySQL is a database which should not have unsecured open ports, as well as port 8080, which is used for http.
+
+Potential Logins: 
+sjohnson@technova.local
+sarah.johnson.technova
+mchen@technova.local
+arodriguez@technova.local
+admin Technova2024!
+Encrypted Password: Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc
+Decrypted Password: Think-Collect-Practical-Best-Gift
+Login credentials: arodriguez Think-Collect-Practical-Best-Gift
