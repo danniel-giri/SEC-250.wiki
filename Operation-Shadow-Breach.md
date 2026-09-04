@@ -33,4 +33,10 @@ I think that the severity of the Apache 2.4.49 vulnerability is an 8/10. I think
 
 I think TechNova decided to keep the vulnerable server running instead of patching immediately was because it was known that it was vulnerable and they separated it from other servers on the network and isolated it.
 I disagree with TechNova's decision because while it is convenient for the business, it isn't worth the large security trade-off of having a server that vulnerable. I think this because the vulnerability gives attackers an easy route into the system root without any way to detect suspicious activity until they gain access to the server.
+Some safety measures that TechNova put in place to reduce risk while keeping the vulnerable server running was putting it on its own separate subnet, making it accessible via SSH without using the default SSH port, and separating it from the rest of the network.
+These compensating controls are not adequate, I would recommend using stronger passwords, not using a specific naming scheme for usernames, and closing unused ports on the server.
+I think it is unethical for a company to knowingly run vulnerable systems because it makes a breach more likely to happen, which affects the workers, customers, and also stakeholders. This could lead to huge amounts of personal data being stolen and the company could face huge consequences.
+This would be acceptable to run if they didn't have it listed as an operational server on their page with information on how its configured and that it is running a vulnerable version of Apache. 
+I think TechNova's leadership team should face legal consequences if a breach were to happen because they have sensitive information about the vulnerable server and its configuration on a public website which allows for attackers to have an easier time gathering information about the vulnerable server and if they hadn't mentioned that they have a vulnerable system then no one would know without doing active reconnaissance work on their network. 
+
 
