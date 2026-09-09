@@ -8,4 +8,8 @@ This makes sense from a security perspective because we don't want people sendin
 Deliverable 2:
 <img width="474" height="66" alt="Screenshot 2026-09-09 125711" src="https://github.com/user-attachments/assets/3f62ae2e-50cd-4772-b968-00b2d76ea209" />
 
+Deliverable 3: Take a screenshot of a failed RDP session for your neighbors.
+
+
+Deliverable 4: Take a screenshot of a failed ping from the blocked IP address.
 
