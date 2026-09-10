@@ -1,3 +1,10 @@
+Deliverable 1: Enter and see if you get their page.
+
+Deliverable 2: Attempt to connect to a neighbor’s website page again. This time, the port 80 rule should block it.
+
+Deliverable 3: Show the instructor that this worked. 
+Take a snip of the result when Neighbor 1 edits (or attempts to edit) the file.
+Take a snip of the result when Neighbor 2 edits (or attempts to edit) the file. 
 
 <img width="606" height="119" alt="Screenshot 2026-09-07 121725" src="https://github.com/user-attachments/assets/692718c6-88af-4320-ad7a-aba87675d6a0" />
 
