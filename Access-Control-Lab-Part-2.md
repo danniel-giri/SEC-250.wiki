@@ -40,7 +40,7 @@ If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?
 50 Event ID 4625 entries in 2 minutes indicates that someone was successfully able to login to a computer with RDP 50 times.
 How many failed login attempts before you'd investigate?
 
-I would investigate after 5 failed login attempts because while people forget their credentials, after a couple attempts they request a credential change or reset their password.
+I would investigate after 5 failed login attempts because while people do forget their credentials, after a couple attempts most people would likely request a credential change or reset their password.
 
 
 
