@@ -34,6 +34,7 @@ RDP connection attempts show up in Event Viewer but not IIS logs
 Which neighbor's blocked web attempts appear in your logs? Why?
 
 Ryan's blocked web attempts appear in my logs. This is because he is trying to access it when access to the website is restricted.
+
 If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?
 
 50 Event ID 4625 entries in 2 minutes indicates that someone was successfully able to login to a computer with RDP 50 times.
