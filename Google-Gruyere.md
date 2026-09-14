@@ -4,12 +4,12 @@ UID: 629051908848610379657298320444748776200
 
 Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
+
 This fits into the injection category because it is a form of XSS.
 
- 
 What kind of impact could this vulnerability have?
 
-This vulnerability can allow attackers to run commands on a server and 
+This vulnerability can allow attackers to run commands on a server and gain unauthorized access to data or run malicious code on the server
  
 How would you fix this vulnerability?
 
@@ -20,27 +20,21 @@ Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
 
-
  What kind of impact could this vulnerability have?
 
-
-
 How would you fix this vulnerability?
-
-
 
 <img width="882" height="460" alt="Screenshot 2026-09-14 124211" src="https://github.com/user-attachments/assets/cf958c40-ca75-47d4-adf1-d29848fa01df" />
 
 Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
-
-
  
 What kind of impact could this vulnerability have?
 
-
  
 How would you fix this vulnerability?
+
+
 
 <img width="500" height="522" alt="image" src="https://github.com/user-attachments/assets/b198fa96-8546-45d2-8ece-9ddc3e2f852b" />
 
@@ -84,3 +78,55 @@ What kind of impact could this vulnerability have?
 
  
 How would you fix this vulnerability?
+
+<img width="904" height="699" alt="image" src="https://github.com/user-attachments/assets/eec6cb5e-932e-40fe-a5d8-f11aa98dd204" />
+
+Reflection questions
+Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
+
+
+ 
+What kind of impact could this vulnerability have?
+
+
+ 
+How would you fix this vulnerability?
+
+<img width="892" height="865" alt="Screenshot 2026-09-14 125814" src="https://github.com/user-attachments/assets/e9518f25-15a2-4fc6-b9ec-acc710fdf7cf" />
+
+Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
+
+
+
+ 
+What kind of impact could this vulnerability have?
+
+
+
+How would you fix this vulnerability?
+
+
+<img width="100" height="28" alt="Screenshot 2026-09-14 130031" src="https://github.com/user-attachments/assets/6de395b2-8354-456c-8576-10a8bc0cda49" />
+
+Reflection questions
+Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
+
+
+ 
+What kind of impact could this vulnerability have?
+
+
+ 
+How would you fix this vulnerability?
+
+ Wrap-Up
+Once you've wrapped up all 9 challenges, look back over your reflection answers and chew on these:
+
+
+Which of these ten bugs could a teammate have caught just by reviewing the code, before the app ever shipped?
+
+
+Which ones would only ever show up by actually running and attacking the app?
+
+
+If you could only add one fix to Gruyere's codebase to wipe out the most bugs at once, what would it be, and why?
