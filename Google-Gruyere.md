@@ -45,3 +45,32 @@ How would you fix this vulnerability?
 <img width="500" height="522" alt="image" src="https://github.com/user-attachments/assets/b198fa96-8546-45d2-8ece-9ddc3e2f852b" />
 
 <img width="1919" height="1079" alt="Screenshot 2026-09-14 124804" src="https://github.com/user-attachments/assets/cee582af-f79b-4ca4-a41f-96ca1d781057" />
+
+Reflection questions
+Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
+
+
+ 
+What kind of impact could this vulnerability have?
+
+
+ 
+How would you fix this vulnerability?
+
+
+<img width="1893" height="127" alt="Screenshot 2026-09-14 125157" src="https://github.com/user-attachments/assets/595875fe-16b3-4d70-bfe1-e0b73c159dff" />
+
+Reflection questions
+Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
+
+
+ 
+What kind of impact could this vulnerability have?
+
+
+
+ How would you fix this vulnerability?
+
+
+<img width="835" height="125" alt="image" src="https://github.com/user-attachments/assets/a1ab7475-4efa-4361-9e84-a05f95aac557" />
+
