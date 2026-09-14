@@ -74,3 +74,13 @@ What kind of impact could this vulnerability have?
 
 <img width="835" height="125" alt="image" src="https://github.com/user-attachments/assets/a1ab7475-4efa-4361-9e84-a05f95aac557" />
 
+Reflection questions
+Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
+
+
+ 
+What kind of impact could this vulnerability have?
+
+
+ 
+How would you fix this vulnerability?
