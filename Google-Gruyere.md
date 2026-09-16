@@ -13,6 +13,8 @@ This vulnerability can allow attackers to run commands on a server and gain unau
  
 How would you fix this vulnerability?
 
+By keeping the data separate from commands and queries using a safe API or using server-side validation to validate inputs.
+
 <img width="1916" height="1035" alt="Screenshot 2026-09-14 123904" src="https://github.com/user-attachments/assets/c2e863dd-6399-45f6-ae07-22e0e2c40130" />
 <img width="1918" height="994" alt="Screenshot 2026-09-14 124013" src="https://github.com/user-attachments/assets/c4ae0840-004f-4379-9828-e0ac127f09b1" />
 
