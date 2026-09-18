@@ -67,13 +67,14 @@ Implement access controls such as authentication methods, denying access to any 
 5. Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
-This fits into injection because it is a form of xss
+This fits into injection and broken access control because it is a form of XSS and allows unauthorized access to private data
  
 What kind of impact could this vulnerability have?
 
 This allows people to read your private account information which gives them unauthorized access to your account and its information.
 
  How would you fix this vulnerability?
+
 
 The way to fix this vulnerability is by having the default access controls for the private data be that only the owner of the account can see it
 
