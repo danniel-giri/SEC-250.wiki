@@ -83,14 +83,15 @@ The way to fix this vulnerability is by having the default access controls for t
 6. Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
-
+This fits into injection and broken access controls because it is a form of XSS and allows you to get out of the folder it was supposed to be in.
  
 What kind of impact could this vulnerability have?
 
-
+This vulnerability could allow you to run your own code on the server and also gain root access if you keep going up directories.
  
 How would you fix this vulnerability?
 
+The way I would fix this vulnerability is by sanitizing and validating all inputs before they are loaded and run on the server.
 <img width="904" height="699" alt="image" src="https://github.com/user-attachments/assets/eec6cb5e-932e-40fe-a5d8-f11aa98dd204" />
 
 7. Reflection questions
