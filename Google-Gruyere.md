@@ -97,40 +97,43 @@ The way I would fix this vulnerability is by sanitizing and validating all input
 7. Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
-
+The categories this fits into is security misconfiguration and broken access control
  
 What kind of impact could this vulnerability have?
 
-
+This allows people to be able to access data they are not supposed to see due to the developer mode not being secured properly or turned off
  
 How would you fix this vulnerability?
+
+Requiring authentication for developer mode/admin privileges
 
 <img width="892" height="865" alt="Screenshot 2026-09-14 125814" src="https://github.com/user-attachments/assets/e9518f25-15a2-4fc6-b9ec-acc710fdf7cf" />
 8. Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
-
-
+The category this fits into is injection 
  
 What kind of impact could this vulnerability have?
 
-
+It allows you to run your own code on the server which can expose sensitive data
 
 How would you fix this vulnerability?
 
-
+The way to fix this vulnerability is by utilizing input validation or sanitization
 <img width="100" height="28" alt="Screenshot 2026-09-14 130031" src="https://github.com/user-attachments/assets/6de395b2-8354-456c-8576-10a8bc0cda49" />
 
 9. Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
-
+The category this fits into is mishandling of exceptional conditions
  
 What kind of impact could this vulnerability have?
 
-
+This could cause entire websites to be shutdown for long periods of time
  
 How would you fix this vulnerability?
+
+The way to fix this vulnerability would be by utilizing a monitoring tool to detect an excessive amount of repeated errors or requests
 
  Wrap-Up
 Once you've wrapped up all 9 challenges, look back over your reflection answers and chew on these:
