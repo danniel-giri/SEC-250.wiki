@@ -141,8 +141,12 @@ Once you've wrapped up all 9 challenges, look back over your reflection answers 
 
 Which of these ten bugs could a teammate have caught just by reviewing the code, before the app ever shipped?
 
+Of these 10 bugs, the last one could've been caught before the app ever shipped just by reviewing the code.
 
 Which ones would only ever show up by actually running and attacking the app?
 
+The white-box attacks need the app to be running in order to be attacked
 
 If you could only add one fix to Gruyere's codebase to wipe out the most bugs at once, what would it be, and why?
+
+I would add input validation because that would remove/make XSS attacks more difficult to execute
