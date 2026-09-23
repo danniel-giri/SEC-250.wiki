@@ -17,7 +17,5 @@ Asymmetric:
 Symmetric: Uses a single key for encryption and decryption. Ex: caesar cipher- the the key is the amount of times a letter shifts.
 
 
-***
-
 Hash Functions:
 
