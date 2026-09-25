@@ -3,6 +3,7 @@ Deliverable 1: Screenshot of your rules file
 <img width="710" height="80" alt="Screenshot 2026-09-21 122727" src="https://github.com/user-attachments/assets/5a40411d-be6e-440a-b2ac-3950ae964420" />
 
 Deliverable 2: Screenshot of both Bob and Eve’s screen. 
+
 Ryan as Bob
 <img width="276" height="43" alt="Screenshot 2026-09-21 123137" src="https://github.com/user-attachments/assets/48f98425-fe5c-4e33-b15b-56e665f8aae6" />
 
@@ -18,7 +19,9 @@ Deliverable 5: Bob and Eve take a screenshot of inputs and outputs
 
 <img width="216" height="48" alt="Screenshot 2026-09-21 124013" src="https://github.com/user-attachments/assets/0158115d-3f8d-4278-b2a1-e46dad7d20d1" />
 
-Deliverable 6-9: Same snips as deliverables 2-5 this time as the opposite role. Danniel as Bob
+Deliverable 6-9: Same snips as deliverables 2-5 this time as the opposite role. 
+
+Danniel as Bob
 <img width="283" height="73" alt="Screenshot 2026-09-21 124340" src="https://github.com/user-attachments/assets/7cd85c33-3f27-4708-aecb-b568137444fd" />
 <img width="645" height="132" alt="Screenshot 2026-09-21 124454" src="https://github.com/user-attachments/assets/4a2038d6-a29a-4b63-b6f7-6d94bedde3b8" />
 <img width="323" height="91" alt="Screenshot 2026-09-21 124732" src="https://github.com/user-attachments/assets/f0e4fbd7-d277-4b86-877f-2e10ed3fb5fd" />
