@@ -15,9 +15,11 @@ United Natural Foods, Inc. (UNFI) was breached on June 5th, 2025, with no confir
 Deliverable 2: How does the technology/vulnerability/malware work?
 
 The attack used is suspected to be a ransomware attack caused by social-engineering, but UNFI didn't say what the true nature of the attack was. 
+
 Deliverable 3: What was impacted? What kind of data and/or how much money was taken?
 
 Over 30,000 stores spanning over the U.S. and Canada were affected, leading to the loss of between 350 and 400 million USD. However, no PII or PHI was affected.
+
 Deliverable 4: What steps could be taken to prevent similar attacks in the future?
 
 Some steps to take in the future to prevent this kind of attack is making sure employees are given security-awareness training, MFA is implemented and enforced, incident response plans are made, and doing regular security audits.
